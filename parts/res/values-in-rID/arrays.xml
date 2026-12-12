@@ -1,9 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string-array name="game_bar_fps_method_entries">
-        <item>API Baru (Default)</item>
-        <item>Sysfs Lama</item>
-    </string-array>
     <string-array name="fps_overlay_update_interval_entries">
         <item>Setiap 500 md</item>
         <item>Setiap detik</item>
@@ -28,19 +24,5 @@
         <item>Teal</item>
         <item>Ungu Elektrik</item>
         <item>Magenta</item>
-    </string-array>
-    <string-array name="game_bar_format_entries">
-        <item>Penuh</item>
-        <item>Minimal</item>
-    </string-array>
-    <string-array name="game_bar_split_mode_entries">
-        <item>Berdampingan</item>
-        <item>Bertumpuk</item>
-    </string-array>
-    <string-array name="game_bar_longpress_entries">
-        <item>1 detik</item>
-        <item>3 detik</item>
-        <item>5 detik</item>
-        <item>10 detik</item>
     </string-array>
 </resources>

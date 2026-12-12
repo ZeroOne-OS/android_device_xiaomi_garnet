@@ -1,9 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string-array name="game_bar_fps_method_entries">
-        <item>يېڭى API (سۈكۈتتىكى)</item>
-        <item>كونا Sysfs</item>
-    </string-array>
     <string-array name="fps_overlay_update_interval_entries">
         <item>ھەر 500ms</item>
         <item>ھەر سېكۇنت</item>
@@ -28,19 +24,5 @@
         <item>يېشىل كۆك</item>
         <item>ئېلېكتىر بىنەپشە</item>
         <item>ماگېنتا</item>
-    </string-array>
-    <string-array name="game_bar_format_entries">
-        <item>تولۇق</item>
-        <item>ئەڭ كىچىك</item>
-    </string-array>
-    <string-array name="game_bar_split_mode_entries">
-        <item>يانمۇ-يان</item>
-        <item>قاتلانغان</item>
-    </string-array>
-    <string-array name="game_bar_longpress_entries">
-        <item>1 سېكۇنت</item>
-        <item>3 سېكۇنت</item>
-        <item>5 سېكۇنت</item>
-        <item>10 سېكۇنت</item>
     </string-array>
 </resources>

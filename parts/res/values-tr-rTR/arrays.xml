@@ -1,9 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string-array name="game_bar_fps_method_entries">
-        <item>Yeni API (Varsayılan)</item>
-        <item>Eski Sysfs</item>
-    </string-array>
     <string-array name="fps_overlay_update_interval_entries">
         <item>Her 500 ms</item>
         <item>Her saniye</item>
@@ -28,19 +24,5 @@
         <item>Deniz Mavisi</item>
         <item>Elektrik Menekşesi</item>
         <item>Macenta</item>
-    </string-array>
-    <string-array name="game_bar_format_entries">
-        <item>Tam</item>
-        <item>Minimal</item>
-    </string-array>
-    <string-array name="game_bar_split_mode_entries">
-        <item>Yan Yana</item>
-        <item>Üst Üste</item>
-    </string-array>
-    <string-array name="game_bar_longpress_entries">
-        <item>1 saniye</item>
-        <item>3 saniye</item>
-        <item>5 saniye</item>
-        <item>10 saniye</item>
     </string-array>
 </resources>

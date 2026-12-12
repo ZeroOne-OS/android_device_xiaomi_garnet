@@ -1,9 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string-array name="game_bar_fps_method_entries">
-        <item>API mới (Mặc định)</item>
-        <item>Sysfs cũ</item>
-    </string-array>
     <string-array name="fps_overlay_update_interval_entries">
         <item>Mỗi 500 ms</item>
         <item>Mỗi giây</item>
@@ -28,19 +24,5 @@
         <item>Xanh mòng két</item>
         <item>Tím điện</item>
         <item>Magenta</item>
-    </string-array>
-    <string-array name="game_bar_format_entries">
-        <item>Đầy đủ</item>
-        <item>Tối thiểu</item>
-    </string-array>
-    <string-array name="game_bar_split_mode_entries">
-        <item>Song song</item>
-        <item>Xếp chồng</item>
-    </string-array>
-    <string-array name="game_bar_longpress_entries">
-        <item>1 giây</item>
-        <item>3 giây</item>
-        <item>5 giây</item>
-        <item>10 giây</item>
     </string-array>
 </resources>

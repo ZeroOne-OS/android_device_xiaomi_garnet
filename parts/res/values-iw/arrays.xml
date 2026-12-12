@@ -1,9 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string-array name="game_bar_fps_method_entries">
-        <item>API חדש (ברירת מחדל)</item>
-        <item>Sysfs ישן</item>
-    </string-array>
     <string-array name="fps_overlay_update_interval_entries">
         <item>כל 500 אלפיות שנייה</item>
         <item>כל שנייה</item>
@@ -28,19 +24,5 @@
         <item>טורקיז</item>
         <item>סגול חשמלי</item>
         <item>מגנטה</item>
-    </string-array>
-    <string-array name="game_bar_format_entries">
-        <item>מלא</item>
-        <item>מינימלי</item>
-    </string-array>
-    <string-array name="game_bar_split_mode_entries">
-        <item>זה לצד זה</item>
-        <item>בערימה</item>
-    </string-array>
-    <string-array name="game_bar_longpress_entries">
-        <item>שנייה 1</item>
-        <item>3 שניות</item>
-        <item>5 שניות</item>
-        <item>10 שניות</item>
     </string-array>
 </resources>
