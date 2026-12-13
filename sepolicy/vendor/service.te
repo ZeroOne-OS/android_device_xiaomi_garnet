@@ -1,2 +1,0 @@
-# PowerOpt AIDL service
-type vendor_hal_poweroptservice_service, hal_service_type, protected_service, service_manager_type;
